@@ -45,6 +45,3 @@ A reusable, shared input component that handles multiple input types.
 - React 18
 - Tailwind CSS
 - JavaScript ES6+
-
-## Submitted for
-BrainyBeam Info-Tech Pvt Ltd - Technology Assessment Task 2
